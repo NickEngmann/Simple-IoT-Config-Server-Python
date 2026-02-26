@@ -127,3 +127,9 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Auto-added by Marisol pipeline
+node_modules/
+*.pyc
+*.o
+debug_*.py
